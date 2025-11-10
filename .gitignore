@@ -1,0 +1,78 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio build outputs
+**/x64/Debug/
+**/x64/Release/
+**/Debug/
+**/Release/
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.idb
+*.tlog/
+*.log
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# macOS/Windows
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# JetBrains
+*.iml
+
+# Logs and databases
+*.sqlite
+
+# Ignore build artifacts and generated DLLs in the repo build folders (they are already committed - you may choose to remove them from git separately)
+/supplychain/x64/
+/supplychain/x64/Debug/
+
+# Keep data directory (do not ignore) so app can persist state
+# /dscomment/web/data/
+
+# Ignore local settings
+.env
+
+# OneDrive sync
+*.ini
+~$*
+
+# Ensure .gitignore itself is tracked
+!/.gitignore
